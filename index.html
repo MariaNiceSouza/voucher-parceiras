@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voucher Exclusivo 42% OFF — Maria Nice | Mundo FitLifeON</title>
+  <meta name="description" content="Benefício exclusivo de 42% OFF na sacola Protocolo Reset 5 Dias (De R$ 99,00 por R$ 57,00). Experimente RESET+ Termogênico e RESET Lovely Energy." />
+  <meta property="og:title" content="Seu Voucher Exclusivo de 42% OFF Chegou! 🎁" />
+  <meta property="og:description" content="Presente VIP de parceria: Sacola Protocolo Reset 5 Dias de R$ 99,00 por apenas R$ 57,00. Toque para ativar no WhatsApp!" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://googleapis.com">
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f8f6;
+      --card: #ffffff;
+      --primary: #163322;
+      --primary-light: #224d34;
+      --accent: #c4a052;
+      --gold-badge: #f5c518;
+      --accent-soft: #fbf7ee;
+      --green-soft: #eaf3ed;
+      --text: #1c2620;
+      --muted: #5a6860;
+      --border: #dfe6e1;
+      --whatsapp: #1fa855;
+      --whatsapp-hover: #188c45;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 16px 12px 40px;
+    }
+
+    .container { max-width: 480px; margin: 0 auto; }
+
+    .partner-hero {
+      background: #111613;
+      color: #fff;
+      border-radius: 20px;
+      padding: 18px 16px;
+      margin-bottom: 16px;
+      border: 1.5px solid var(--accent);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    }
+
+    .partner-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .partner-avatar-wrap {
+      position: relative;
+      width: 68px;
+      height: 68px;
+      flex-shrink: 0;
+    }
+
+    .partner-avatar {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2.5px solid var(--accent);
+      background: #fff;
+      display: block;
+    }
+
+    .partner-fallback {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      border: 2.5px solid var(--accent);
+      background: var(--primary);
+      color: var(--gold-badge);
+      font-weight: 800;
+      font-size: 20px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .partner-info h2 {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.25;
+    }
+
+    .partner-handle {
+      font-size: 12.5px;
+      color: #e6cf98;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .partner-bio {
+      font-size: 12px;
+      color: #cbd5cf;
+      margin-top: 4px;
+    }
+
+    .collab-bar {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 11.5px;
+      color: #e8efe9;
+    }
+
+    .collab-bar span strong { color: var(--gold-badge); }
+
+    .header {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .header h1 {
+      font-size: 25px;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+
+    .header p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 18px rgba(22, 51, 34, 0.05);
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .product-box {
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 10px;
+      background: #fcfdfc;
+      text-align: center;
+    }
+
+    .product-box.energy {
+      border-color: #e6d5ad;
+      background: var(--accent-soft);
+    }
+
+    .product-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .tag-termo { background: var(--green-soft); color: var(--primary); }
+    .tag-energy { background: #f3e4c2; color: #7a5c18; }
+
+    .product-box h3 {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .product-box p {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .protocol-includes {
+      background: var(--green-soft);
+      border-radius: 12px;
+      padding: 12px;
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--primary);
+    }
+
+    .protocol-includes strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 13px;
+    }
+
+    .protocol-includes ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .voucher-box {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: #fff;
+      border-radius: 18px;
+      padding: 22px 18px;
+      text-align: center;
+      margin-bottom: 16px;
+      border: 1.5px solid var(--accent);
+    }
+
+    .voucher-label {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #e6cf98;
+      font-weight: 700;
+    }
+
+    .discount-highlight {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--gold-badge);
+      margin: 6px 0 2px;
+      line-height: 1.1;
+    }
+
+    .discount-sub {
+      font-size: 13px;
+      color: #fff;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .voucher-code {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1.5px dashed #e6cf98;
+      color: #fff;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 8px 20px;
+      border-radius: 12px;
+      margin: 6px 0 10px;
+    }
+
+    .price-anchor {
+      font-size: 13.5px;
+      color: #e8efe9;
+      margin-bottom: 16px;
+    }
+
+    .price-anchor s { color: #ffb3b3; }
+    .price-anchor strong { color: var(--gold-badge); font-size: 17px; }
+
+    .btn-wpp {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: var(--whatsapp);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15.5px;
+      padding: 15px 16px;
+      border-radius: 12px;
+      transition: background 0.2s;
+      box-shadow: 0 4px 12px rgba(31, 168, 85, 0.35);
+    }
+
+    .btn-wpp:hover { background: var(--whatsapp-hover); }
+
+    .mentor-card {
+      background: #111613;
+      color: #fff;
+      border-radius: 18px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 16px;
+      border: 1px solid var(--accent);
+    }
+
+    .mentor-card img {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold-badge);
+      background: #000;
+      flex-shrink: 0;
+    }
+
+    .mentor-info h4 {
+      font-size: 16px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .mentor-info p {
+      font-size: 12px;
+      color: #e6cf98;
+      margin: 2px 0 6px;
+    }
+
+    .insta-pill {
+      display: inline-block;
+      background: var(--gold-badge);
+      color: #111;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="partner-hero" id="partnerHero">
+      <div class="partner-top">
+        <div class="partner-avatar-wrap">
+          <img id="partnerImg" class="partner-avatar" src="" alt="Logo Parceira" onerror="this.style.display='none'; document.getElementById('partnerFallback').style.display='flex';" />
+          <div id="partnerFallback" class="partner-fallback">VIP</div>
+        </div>
+        <div class="partner-info">
+          <h2 id="partnerName">Parceria VIP • Mundo FitLifeON</h2>
+          <div class="partner-handle" id="partnerHandle">@marianicesouzaoficial</div>
+          <div class="partner-bio" id="partnerBio">Benefício exclusivo de bem-estar e energia</div>
+        </div>
+      </div>
+      <div class="collab-bar">
+        <span>✨ Parceria Oficial <strong>Collab VIP</strong></span>
+        <span>42% OFF Liberado</span>
+      </div>
+    </div>
+
+    <div class="header">
+      <h1>Seu voucher de 42% chegou</h1>
+      <p id="partnerSubtitle">Um presente exclusivo para você cuidar da sua rotina com mais leveza, energia e foco.</p>
+    </div>
+
+    <div class="card">
+      <div class="products-grid">
+        <div class="product-box">
+          <span class="product-tag tag-termo">Termogênico</span>
+          <h3>RESET+</h3>
+          <p>Reduz retenção, melhora digestão, reativa o metabolismo e dá leveza.</p>
+        </div>
+        <div class="product-box energy">
+          <span class="product-tag tag-energy">Energy</span>
+          <h3>RESET LOVELY</h3>
+          <p>À base de guaraná e chá preto: mais energia, disposição e hidratação.</p>
+        </div>
+      </div>
+
+      <div class="protocol-includes">
+        <strong>🎁 O que inclui na Sacola Protocolo Reset 5 Dias:</strong>
+        <ul>
+          <li>✓ 5 porções Reset 500 ml (Termogênico ou Energy)</li>
+          <li>✓ Protocolo de Alimentação Anti-Inflamatório</li>
+          <li>✓ Vídeo Aulas-Treinos para acelerar resultados</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="voucher-box">
+      <div class="voucher-label" id="voucherLabel">VOUCHER EXCLUSIVO DE PARCERIA</div>
+      <div class="discount-highlight">42% de desconto</div>
