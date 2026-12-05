@@ -345,7 +345,7 @@
         </div>
         <div class="partner-info">
           <h2 id="partnerName">Parceria VIP • Mundo FitLifeON</h2>
-          <div class="partner-handle" id="partnerHandle">@marianicesouzaoficial</div>
+          <div class="partner-handle" id="partnerHandle">@mundofit.lifeon</div>
           <div class="partner-bio" id="partnerBio">Benefício exclusivo de bem-estar e energia</div>
         </div>
       </div>
@@ -387,3 +387,99 @@
     <div class="voucher-box">
       <div class="voucher-label" id="voucherLabel">VOUCHER EXCLUSIVO DE PARCERIA</div>
       <div class="discount-highlight">42% de desconto</div>
+      <div class="discount-sub">Na sacola com 5 unidades (Protocolo Reset 5 Dias)</div>
+      <div class="voucher-code" id="voucherCode">FITLIFE42</div>
+      <div class="price-anchor">De <s>R$ 99,00</s> por apenas <strong>R$ 57,00</strong> • Toque abaixo:</div>
+      <a href="#" id="mainWppBtn" class="btn-wpp" target="_blank" rel="noopener">
+        💬 Quero usar meu voucher de 42%
+      </a>
+    </div>
+
+    <div class="mentor-card">
+      <img src="maria-nice.png" alt="Maria Nice" onerror="this.style.display='none'" />
+      <div class="mentor-info">
+        <h4>Maria Nice • Espaço Mundo FitLifeON</h4>
+        <p>Estratégias & Receitas para um Corpo Saudável e em Forma</p>
+        <div style="display:flex; flex-wrap:wrap; gap:6px;">
+          <a class="insta-pill" href="https://instagram.com" target="_blank" rel="noopener">
+            @mundofit.lifeon
+          </a>
+          <a class="insta-pill" href="https://instagram.com" target="_blank" rel="noopener">
+            @marianicesouzaoficial
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = "5538992713601";
+
+    const PARCEIRAS = {
+      opalla: {
+        nome: "OPALLA BEAUTY",
+        arroba: "@opallabeauty_",
+        bio: "Estética Avançada • Laser • Cabelos • Unhas",
+        iniciais: "OB",
+        imagem: "logo-opalla.jpg",
+        cupom: "OPALLA42",
+        subtitulo: "Presente exclusivo para clientes da Opalla Beauty: 42% de desconto na sacola com 5 unidades."
+      },
+      queren: {
+        nome: "Queren Gabrielle | Cílios e Sobrancelhas",
+        arroba: "@gabriellecanela",
+        bio: "Especialista em Cílios e Sobrancelhas • Montes Claros - MG",
+        iniciais: "QG",
+        imagem: "logo-queren.jpg",
+        cupom: "QUEREN42",
+        subtitulo: "Presente exclusivo para clientes da Queren Gabrielle: 42% de desconto na sacola com 5 unidades."
+      },
+      ingryd: {
+        nome: "Ingryd Lash Beauty",
+        arroba: "@ingrydlashbeauty",
+        bio: "Especialista em Extensão de Cílios & Beleza",
+        iniciais: "IL",
+        imagem: "logo-ingryd.jpg",
+        cupom: "INGRYD42",
+        subtitulo: "Presente exclusivo para seguidoras e clientes da Ingryd Lash Beauty: 42% de desconto na sacola com 5 unidades."
+      },
+      unna: {
+        nome: "Unna Semijoias & Mesa para Receber",
+        arroba: "@unnasemijoias",
+        bio: "Semijoias & Mesa Posta • Janaúba - MG",
+        iniciais: "UM",
+        imagem: "logo-unna.jpg",
+        cupom: "UNNA42",
+        subtitulo: "Presente especial do evento Unna Semijoias & Mesa para Receber: 42% de desconto na sacola com 5 unidades."
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const key = (params.get("p") || "").toLowerCase().trim();
+    const parceira = PARCEIRAS[key] || {
+      nome: "Parceria VIP • Mundo FitLifeON",
+      arroba: "@mundofit.lifeon",
+      bio: "Bebidas funcionais e protocolos de bem-estar",
+      iniciais: "VIP",
+      imagem: "maria-nice.png",
+      cupom: "FITLIFE42",
+      subtitulo: "Presente exclusivo: 42% de desconto na sacola com 5 unidades do Protocolo Reset 5 Dias."
+    };
+
+    document.getElementById("partnerName").textContent = parceira.nome;
+    document.getElementById("partnerHandle").textContent = parceira.arroba;
+    document.getElementById("partnerBio").textContent = parceira.bio;
+    document.getElementById("partnerFallback").textContent = parceira.iniciais;
+    document.getElementById("partnerImg").src = parceira.imagem;
+    document.getElementById("partnerSubtitle").textContent = parceira.subtitulo;
+    document.getElementById("voucherCode").textContent = parceira.cupom;
+
+    if (PARCEIRAS[key]) {
+      document.getElementById("voucherLabel").textContent = `EXCLUSIVO CLIENTES ${parceira.nome.toUpperCase()}`;
+    }
+
+    const msgPrincipal = `Oi Maria Nice! Vim pela parceria com *${parceira.nome}* (${parceira.arroba}) e quero usar meu voucher de *42% de desconto* (*${parceira.cupom}*) na sacola com 5 unidades (de R$ 99 por R$ 57)! 😊`;
+    document.getElementById("mainWppBtn").href = `https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(msgPrincipal)}`;
+  </script>
+</body>
+</html>
